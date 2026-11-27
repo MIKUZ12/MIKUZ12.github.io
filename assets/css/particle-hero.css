@@ -8,10 +8,11 @@
     min-height: 360px;
     margin: 0 0 28px;
     padding: 25px 28px 22px;
-    border: 1px solid rgba(200, 125, 94, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.82);
     border-radius: 16px;
-    background: radial-gradient(ellipse at 50% 43%, #f4e9dd 0, rgba(248, 242, 234, 0.7) 38%, transparent 72%), var(--site-bg, #faf9f7);
-    color: #847464;
+    background: radial-gradient(ellipse at 50% 44%, rgba(255, 255, 255, 0.75), transparent 64%),
+        linear-gradient(123deg, #d1d4d9, #f7f7f6 31%, #dcdde1 57%, #ebe9e6 77%, #d3d7dc);
+    color: #41454c;
 }
 
 .particle-hero::before,
@@ -21,7 +22,7 @@
     z-index: -1;
     width: 310px;
     height: 310px;
-    border: 1px solid rgba(180, 145, 108, 0.10);
+    border: 1px solid rgba(86, 92, 103, 0.12);
     border-radius: 50%;
     pointer-events: none;
 }
@@ -50,9 +51,9 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    font: 9px/1.5 "SFMono-Regular", Consolas, monospace;
+    font: 11px/1.5 var(--site-serif);
     letter-spacing: 0.1em;
-    color: #8a7765;
+    color: #51565e;
 }
 
 .particle-hero .particle-hero__sound {
@@ -67,8 +68,8 @@
     border-radius: 20px;
     background: transparent;
     box-shadow: none;
-    color: #8a7765;
-    font: 10px/1.2 "SFMono-Regular", Consolas, monospace;
+    color: #51565e;
+    font: 13px/1.2 var(--site-serif);
     text-transform: none;
     cursor: pointer;
     transition: background 0.4s, color 0.4s;
@@ -90,8 +91,8 @@
 
 .particle-hero .particle-hero__eyebrow {
     margin: 0 0 8px;
-    color: #9b806c;
-    font: 14px/1.5 "SFMono-Regular", Consolas, monospace;
+    color: #4c5159;
+    font: 14px/1.5 var(--site-serif);
     letter-spacing: 0.24em;
 }
 
@@ -99,9 +100,9 @@
     margin: 0;
     padding: 0;
     border: 0;
-    font: 500 clamp(40px, 5.5vw, 70px)/1.25 Georgia, "Times New Roman", serif;
+    font: 500 clamp(40px, 5.5vw, 70px)/1.25 var(--site-serif);
     letter-spacing: -0.045em;
-    color: #b47752;
+    color: #383c43;
 }
 
 .page__content .particle-hero__title::before { display: none; }
@@ -110,18 +111,18 @@
 
 .particle-hero .particle-hero__welcome {
     margin: 14px 0 0;
-    color: #796e64;
-    font: italic 17px/1.5 Georgia, "Times New Roman", serif;
+    color: #51555b;
+    font: italic 17px/1.5 var(--site-serif);
 }
 
 .particle-hero .particle-hero__research {
     margin: 12px 0 0;
-    color: #8a7c6c;
-    font: 10px/1.5 "SFMono-Regular", Consolas, monospace;
+    color: #545960;
+    font: 13px/1.5 var(--site-serif);
     letter-spacing: 0.055em;
 }
 
-.particle-hero__research span { margin: 0 9px; color: #b7a491; }
+.particle-hero__research span { margin: 0 9px; color: #737983; }
 .particle-hero.is-animated .particle-hero__coordinate { animation: hero-float 12s ease-in-out -4s infinite; }
 @keyframes hero-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
 
@@ -132,7 +133,7 @@
     .page__content .particle-hero__title { font-size: clamp(36px, 10.5vw, 50px); }
     .particle-hero__title-line { display: block; width: fit-content; margin: 0 auto; }
     .particle-hero .particle-hero__welcome { font-size: 15px; }
-    .particle-hero .particle-hero__sound { min-height: 44px; font-size: 9px; }
+    .particle-hero .particle-hero__sound { min-height: 44px; font-size: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -142,5 +143,5 @@
 @media print {
     .particle-hero { min-height: auto; background: none; border: none; }
     .particle-hero__canvas, .particle-hero__footer { display: none; }
-    .particle-hero.is-ready .particle-hero__title { color: #b47752; }
+    .particle-hero.is-ready .particle-hero__title { color: #383c43; }
 }

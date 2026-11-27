@@ -1,15 +1,4 @@
 <style>
-    @import url('https://fonts.googleapis.com/css2?family=Arial+Rounded+MT+Bold&display=swap');
-
-    body,
-    .page__content,
-    .sidebar,
-    .author__name {
-        font-family: 'Arial Rounded MT Bold', 'Verdana', sans-serif !important;
-        font-size: 15px;
-        font-weight: normal;
-    }
-
     /* Only headings and explicitly bold elements use the bold weight */
     .page__content p,
     .page__content li,
@@ -59,7 +48,7 @@
         overflow-y: auto;
         overscroll-behavior-y: contain;
         padding: 14px 18px;
-        background: #f7f7f7;
+        background: var(--silver-panel);
         border: 0;
         border-radius: 10px;
         scrollbar-width: thin;
@@ -145,7 +134,7 @@
     .experience-card {
         display: flex;
         align-items: center;
-        background: #f9f9f9;
+        background: var(--silver-panel);
         border-radius: 8px;
         padding: 16px;
         box-shadow: 0 4px 8px rgba(0,0,0,0.05);
@@ -169,9 +158,9 @@
         display: flex;
         align-items: center;
         padding: 12px;
-        border: 1.5px solid #ddd;
+        border: 1.5px solid #c9ccd1;
         border-radius: 8px;
-        background: #fff;
+        background: var(--silver-panel);
         box-sizing: border-box;
         margin-bottom: 20px;
         transition: box-shadow 0.3s ease;
@@ -179,13 +168,10 @@
     }
     .publication-card__layout { display: flex; align-items: center; width: 100%; min-width: 0; }
     .publication-card:hover { box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
-    .publication-card.first-author:not(.featured) { border-color: #f1d3c8; }
     .publication-card.featured {
-        border-color: #f1d3c8;
-        background: #fffaf8;
-        box-shadow: 0 3px 8px rgba(200,125,94,0.10);
+        border-color: #b7bbc2;
+        box-shadow: 0 3px 8px rgba(55,60,70,0.10);
     }
-    .publication-card.featured:hover { box-shadow: 0 8px 16px rgba(200,125,94,0.16); }
     .pub-thumb {
         width: 200px;
         height: 120px;

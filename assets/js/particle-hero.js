@@ -11,7 +11,7 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const coarsePointer = window.matchMedia('(pointer: coarse)');
   const pointer = { x: 0, y: 0, active: false };
-  const palette = ['#ad704f', '#c0875e', '#aa8158', '#cb9c73'];
+  const palette = ['#282c32', '#34383f', '#454a52', '#575c64'];
   let particles = [];
   let dust = [];
   let width = 0;
@@ -100,12 +100,12 @@
       const x = star.x + Math.sin(time * 0.16 * star.speed + star.phase) * 11;
       const y = star.y + Math.cos(time * 0.12 * star.speed + star.phase) * 9;
       ctx.globalAlpha = 0.18 + (1 + Math.sin(time * 0.5 + star.phase)) * 0.10;
-      ctx.fillStyle = '#ba9168';
+      ctx.fillStyle = '#737983';
       ctx.beginPath();
       ctx.arc(x, y, star.radius, 0, Math.PI * 2);
       ctx.fill();
       if (star.radius > 1.4) {
-        ctx.strokeStyle = '#ba9168';
+        ctx.strokeStyle = '#737983';
         ctx.lineWidth = 0.6;
         ctx.beginPath();
         ctx.moveTo(x - 3, y); ctx.lineTo(x + 3, y);

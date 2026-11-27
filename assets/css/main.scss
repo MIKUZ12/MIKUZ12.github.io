@@ -138,16 +138,28 @@ h1:before, .anchor:before {
 }
 
 :root {
-    --site-bg: #faf9f7;
-    --section-title: #c87d5e;
-    --masthead-bg-custom: #fdfcfb;
-    --masthead-shadow: 0 10px 28px rgba(125, 102, 86, 0.08);
-    --nav-shadow: 0 8px 18px rgba(200, 125, 94, 0.18);
+    --site-serif: Baskerville, "Palatino Linotype", Georgia, "Times New Roman", serif;
+    --site-bg: #e0e2e5;
+    --silver-panel: linear-gradient(115deg, rgba(255, 255, 255, 0.84), rgba(238, 239, 242, 0.78));
+    --section-title: #34373c;
+    --masthead-bg-custom: #edeef0;
+    --masthead-shadow: 0 6px 22px rgba(49, 54, 65, 0.08);
+    --nav-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7);
 }
 
-html,
-body {
+html {
     background-color: var(--site-bg);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 78% 5%, rgba(255, 255, 255, 0.82), transparent 52%),
+        linear-gradient(118deg, #cbced3 0%, #e9eaec 26%, #d9dadd 49%, #f2f1ef 73%, #d3d7dd 100%);
 }
 
 #main {
@@ -155,18 +167,18 @@ body {
 }
 
 body,
-.sidebar,
-.page__content,
-.author__name,
-.masthead {
-    font-family: "Space Grotesk", "Trebuchet MS", Helvetica, sans-serif;
+.page__content h1,
+.sidebar .author__name,
+.sidebar .author__bio,
+.masthead__inner-wrap {
+    font-family: var(--site-serif);
 }
 
 .masthead {
     position: sticky;
     top: 0;
     background-color: var(--masthead-bg-custom) !important;
-    border-bottom: 1px solid rgba(200, 125, 94, 0.14);
+    border-bottom: 1px solid rgba(77, 81, 90, 0.13);
     box-shadow: var(--masthead-shadow);
 }
 
@@ -313,7 +325,6 @@ body,
     white-space: nowrap;
     word-break: normal;
     overflow-wrap: normal;
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
 }
 
 .author__urls-wrapper {
