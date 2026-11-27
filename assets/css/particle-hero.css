@@ -8,10 +8,9 @@
     min-height: 360px;
     margin: 0 0 28px;
     padding: 25px 28px 22px;
-    border: 1px solid rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.52);
     border-radius: 16px;
-    background: radial-gradient(ellipse at 50% 44%, rgba(255, 255, 255, 0.75), transparent 64%),
-        linear-gradient(123deg, #d1d4d9, #f7f7f6 31%, #dcdde1 57%, #ebe9e6 77%, #d3d7dc);
+    background-color: rgba(255, 255, 255, 0.24);
     color: #41454c;
 }
 
@@ -22,7 +21,7 @@
     z-index: -1;
     width: 310px;
     height: 310px;
-    border: 1px solid rgba(86, 92, 103, 0.12);
+    border: 1px solid rgba(86, 92, 103, 0.08);
     border-radius: 50%;
     pointer-events: none;
 }
@@ -75,8 +74,8 @@
     transition: background 0.4s, color 0.4s;
 }
 
-.particle-hero .particle-hero__sound:hover { color: #a76146; background: rgba(200, 125, 94, 0.08); }
-.particle-hero .particle-hero__sound:focus-visible { outline: 2px solid #c87d5e; outline-offset: 3px; }
+.particle-hero .particle-hero__sound:hover { color: var(--site-accent); background: rgba(72, 93, 113, 0.08); }
+.particle-hero .particle-hero__sound:focus-visible { outline: 2px solid var(--site-accent); outline-offset: 3px; }
 .particle-hero [hidden] { display: none; }
 .particle-hero__sound-waves { display: none; }
 .particle-hero__sound[aria-pressed="true"] .particle-hero__sound-waves { display: block; }
