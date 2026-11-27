@@ -91,7 +91,7 @@
 .particle-hero .particle-hero__eyebrow {
     margin: 0 0 8px;
     color: #4c5159;
-    font: 14px/1.5 var(--site-serif);
+    font: 15px/1.5 var(--site-serif);
     letter-spacing: 0.24em;
 }
 
@@ -99,7 +99,7 @@
     margin: 0;
     padding: 0;
     border: 0;
-    font: 500 clamp(40px, 5.5vw, 70px)/1.25 var(--site-serif);
+    font: 500 clamp(43px, 5.9vw, 75px)/1.25 var(--site-serif);
     letter-spacing: -0.045em;
     color: #383c43;
 }
@@ -111,13 +111,13 @@
 .particle-hero .particle-hero__welcome {
     margin: 14px 0 0;
     color: #51555b;
-    font: italic 17px/1.5 var(--site-serif);
+    font: italic 18.5px/1.5 var(--site-serif);
 }
 
 .particle-hero .particle-hero__research {
     margin: 12px 0 0;
     color: #545960;
-    font: 13px/1.5 var(--site-serif);
+    font: 14px/1.5 var(--site-serif);
     letter-spacing: 0.055em;
 }
 
@@ -128,10 +128,10 @@
 @media (max-width: 600px) {
     .particle-hero { min-height: 320px; padding: 22px 18px 20px; border-radius: 12px; }
     .particle-hero__intro { padding: 43px 0 34px; }
-    .particle-hero .particle-hero__eyebrow { font-size: 13px; letter-spacing: 0.18em; }
-    .page__content .particle-hero__title { font-size: clamp(36px, 10.5vw, 50px); }
+    .particle-hero .particle-hero__eyebrow { font-size: 14px; letter-spacing: 0.18em; }
+    .page__content .particle-hero__title { font-size: clamp(39px, 11.3vw, 54px); }
     .particle-hero__title-line { display: block; width: fit-content; margin: 0 auto; }
-    .particle-hero .particle-hero__welcome { font-size: 15px; }
+    .particle-hero .particle-hero__welcome { font-size: 16px; }
     .particle-hero .particle-hero__sound { min-height: 44px; font-size: 12px; }
 }
 
