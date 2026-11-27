@@ -143,6 +143,7 @@ h1:before, .anchor:before {
     --silver-panel: linear-gradient(115deg, rgba(255, 255, 255, 0.84), rgba(238, 239, 242, 0.78));
     --section-title: #34373c;
     --site-accent: #485d71;
+    --name-accent: #93364b;
     --site-muted: #56616b;
     --masthead-bg-custom: #edeef0;
     --masthead-shadow: 0 6px 22px rgba(49, 54, 65, 0.08);
@@ -275,20 +276,20 @@ body,
 }
 
 @include breakpoint($large) {
-    #main {
-        --profile-width: clamp(128px, 12vw, 160px);
-        --profile-gap: clamp(18px, 2vw, 28px);
-    }
-
     #main > .sidebar {
-        width: var(--profile-width);
-        margin-right: var(--profile-gap);
+        width: max-content;
+        margin-right: clamp(18px, 2vw, 28px);
     }
 
     #main > .sidebar + .page {
-        width: calc(100% - var(--profile-width) - var(--profile-gap));
+        display: flow-root;
+        float: none;
+        width: auto;
         padding-left: 0;
     }
+
+    .sidebar .author__avatar { max-width: 160px; }
+    .sidebar .author__bio { white-space: nowrap; }
 
     .sidebar .profile_box .author__name {
         font-size: clamp(1.45rem, 1.8vw, 1.8rem);
