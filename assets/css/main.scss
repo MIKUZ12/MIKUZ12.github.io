@@ -137,8 +137,16 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
+@font-face {
+    font-family: "Forum";
+    src: url("../fonts/forum/latin-regular.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 :root {
-    --site-serif: Baskerville, "Palatino Linotype", Georgia, "Times New Roman", serif;
+    --site-serif: "Forum", Baskerville, Georgia, "Times New Roman", serif;
     --site-bg: #e0e2e5;
     --silver-panel: linear-gradient(115deg, rgba(255, 255, 255, 0.84), rgba(238, 239, 242, 0.78));
     --section-title: #34373c;
