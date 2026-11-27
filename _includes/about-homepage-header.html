@@ -149,7 +149,7 @@
     .experience-info { min-width: 0; font-size: var(--news-date-size); line-height: 1.5; }
     .experience-info strong { font-size: var(--news-text-size); }
     .experience-info a,
-    .resume-list--education .resume-detail a { text-decoration: none; color: var(--name-accent); }
+    .resume-list--education .resume-detail a { text-decoration: none; }
     .publication-card {
         display: flex;
         align-items: center;
@@ -178,7 +178,6 @@
         background: #fff;
         border: 1px solid #e3e5e8;
     }
-    .self-author { color: var(--name-accent); }
     .pub-meta-row {
         display: flex;
         align-items: center;
@@ -209,7 +208,14 @@
     .pub-body p:last-child { margin-bottom: 0; }
     .pub-title { font-size: 1.12rem; }
     .page__content strong { font-weight: 400; color: var(--section-title); }
-    .page__content > p strong { color: var(--name-accent); font-style: italic; font-weight: 700; }
+    .page__content > p strong,
+    .self-author,
+    .experience-info a,
+    .resume-list--education .resume-detail a {
+        color: var(--name-accent);
+        font-weight: 700;
+    }
+    .page__content > p strong { font-style: italic; }
     .pub-authors { font-size: 0.88rem; color: #6b7280; font-weight: normal; }
     .pub-desc { font-weight: normal; font-size: 0.93rem; color: #5f6368; }
     .pub-note { font-size: 0.82rem; color: var(--site-muted); font-weight: normal; }
