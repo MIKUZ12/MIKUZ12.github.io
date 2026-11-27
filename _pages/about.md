@@ -110,7 +110,7 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
   <div class="publication-card__layout">
     <img src="images/ttabc.png" alt="TTABC overview" class="pub-thumb">
     <div class="pub-body">
-      <p class="pub-title"><strong>What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from a Update Perspective</strong></p>
+      <p class="pub-title pub-title--emphasized"><strong>What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from a Update Perspective</strong></p>
       <p class="pub-authors">Jiazhen Huang<sup>†</sup>, Xiao Chen<sup>†</sup>, <span class="self-author">Zhiming Liu</span><sup>†</sup>, Yaru Sun, Jingyan Jiang, Zhi Wang</p>
       <p class="pub-desc">We show that adaptation gains primarily arise from test-time evidence and reliable proxies rather than heavy optimization, and the most effective adaptation paradigm varies with the type of distribution shift.</p>
       <p class="pub-note"><sup>†</sup> indicates equal contribution (co-first authors).</p>
