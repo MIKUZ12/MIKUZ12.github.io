@@ -1,5 +1,26 @@
 (function () {
   document.addEventListener('DOMContentLoaded', function () {
+    const filters = document.querySelector('.pub-filters');
+    if (!filters) return;
+
+    const buttons = filters.querySelectorAll('button');
+    const groups = document.querySelectorAll('[data-pub-group]');
+    buttons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        buttons.forEach(function (item) {
+          item.setAttribute('aria-pressed', String(item === button));
+        });
+        groups.forEach(function (group) {
+          group.hidden = button.value !== 'all' && button.value !== group.dataset.pubGroup;
+        });
+      });
+    });
+    filters.hidden = false;
+  });
+})();
+
+(function () {
+  document.addEventListener('DOMContentLoaded', function () {
     var links = Array.prototype.slice.call(document.querySelectorAll('.site-nav__link[href*="#"]'));
     if (!links.length) return;
 

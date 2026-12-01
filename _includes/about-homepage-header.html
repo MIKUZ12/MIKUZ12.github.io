@@ -150,6 +150,34 @@
     .experience-info strong { font-size: var(--news-text-size); }
     .experience-info a,
     .resume-list--education .resume-detail a { text-decoration: none; }
+    .publications [hidden] { display: none; }
+    .pub-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+    }
+    .pub-filters button {
+        padding: 0.32em 0.85em;
+        border: 1px solid #b9bec5;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.48);
+        color: var(--section-title);
+        font: inherit;
+        font-size: 0.94rem;
+        cursor: pointer;
+    }
+    .pub-filters button[aria-pressed="true"] {
+        background: var(--name-accent);
+        border-color: var(--name-accent);
+        color: white;
+    }
+    .page__content .pub-group-heading {
+        margin: 1.2rem 0 0.6rem;
+        padding: 0;
+        border: 0;
+        color: var(--section-title);
+        font: 400 1.22rem/1.25 var(--site-serif);
+    }
     .publication-card {
         display: flex;
         align-items: center;
@@ -182,27 +210,39 @@
         display: flex;
         align-items: center;
         flex-wrap: wrap;
-        gap: 7px 11px;
-        margin-top: 5px;
+        gap: 0.35rem;
+        margin-top: 0.35rem;
         line-height: 1.35;
     }
-    .pub-venue { color: var(--site-accent); font-style: italic; font-weight: 400; white-space: nowrap; }
-    .pub-badge {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.35em;
-        padding: 2px 8px;
-        border-radius: 999px;
-        font-size: 11px;
-        font-weight: 400;
-        background: rgba(107,114,128,0.08);
-        color: #6b7280;
-        border: 1px solid transparent;
+    .pub-venue {
+        margin-right: 0.35rem;
+        color: var(--name-accent);
+        font-size: 0.93rem;
+        font-weight: 700;
         white-space: nowrap;
     }
-    .pub-badge::before { content: ""; width: 0.45em; height: 0.45em; border-radius: 999px; background: currentColor; opacity: 0.75; }
-    .pub-links { display: inline-flex; align-items: center; gap: 9px; }
-    .pub-links a { color: var(--site-accent); white-space: nowrap; }
+    .pub-meta-row .pub-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.42em;
+        min-height: 26px;
+        padding: 0.12em 0.6em;
+        border: 1px solid #c8cbd0;
+        border-radius: 5px;
+        background: rgba(255, 255, 255, 0.64);
+        color: var(--section-title);
+        font-size: 0.88rem;
+        text-decoration: none;
+        white-space: nowrap;
+    }
+    .pub-link i { font-size: 0.83em; }
+    .pub-link .fas { font-weight: 900; }
+    .pub-meta-row .pub-link:hover,
+    .pub-filters button[aria-pressed="false"]:hover {
+        border-color: var(--name-accent);
+        color: var(--name-accent);
+    }
+    .publications :focus-visible { outline: 2px solid var(--name-accent); outline-offset: 2px; }
     .pub-body { display: flex; flex-direction: column; gap: 0; min-width: 0; }
     .pub-body p { margin: 0 0 0.45rem 0; line-height: 1.5; }
     .pub-body p:last-child { margin-bottom: 0; }

@@ -1,0 +1,41 @@
+<div class="publications">
+  <div class="pub-filters" role="group" aria-label="Filter publications by research area" hidden>
+    <button type="button" value="all" aria-pressed="true">All</button>
+    {% for group in site.data.publications %}
+    <button type="button" value="{{ group.id }}" aria-pressed="false">{{ group.label }}</button>
+    {% endfor %}
+  </div>
+  {% for group in site.data.publications %}
+  <section data-pub-group="{{ group.id }}" aria-labelledby="pub-{{ group.id }}">
+    <h2 id="pub-{{ group.id }}" class="pub-group-heading">{{ group.heading }}</h2>
+    {% for paper in group.papers %}
+    <article class="publication-card{% if paper.featured %} featured{% endif %}">
+      <div class="publication-card__layout">
+        <img class="pub-thumb" src="{{ paper.image | prepend: '/images/' | relative_url }}" alt="{{ paper.alt | escape }}" loading="lazy">
+        <div class="pub-body">
+          <p class="pub-title{% if paper.emphasize_title %} pub-title--emphasized{% endif %}"><strong>{{ paper.title | escape }}</strong></p>
+          <p class="pub-authors">{% for author in paper.authors %}
+            {%- if author == site.author.name -%}<span class="self-author">{{ author | escape }}</span>{%- else -%}{{ author | escape }}{%- endif -%}
+            {%- if paper.equal_contributors and forloop.index <= paper.equal_contributors -%}<sup>†</sup>{%- endif -%}
+            {%- unless forloop.last -%}, {% endunless %}{% endfor %}</p>
+          <p class="pub-desc">{{ paper.description | escape }}</p>
+          {% if paper.equal_contributors %}
+          <p class="pub-note"><sup>†</sup> indicates equal contribution (co-first authors).</p>
+          {% endif %}
+          <div class="pub-meta-row">
+            <span class="pub-venue">{{ paper.venue }}</span>
+            <a class="pub-link" href="{{ paper.arxiv }}"><i class="fas fa-file-alt" aria-hidden="true"></i>arXiv</a>
+            {% if paper.code %}
+            <a class="pub-link" href="{{ paper.code }}"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
+            {% endif %}
+            {% if paper.project %}
+            <a class="pub-link" href="{{ paper.project }}"><i class="fas fa-globe" aria-hidden="true"></i>Project page</a>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>

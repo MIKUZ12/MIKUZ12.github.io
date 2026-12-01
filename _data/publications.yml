@@ -1,0 +1,106 @@
+- id: embodied-ai
+  label: Embodied AI
+  heading: Embodied AI
+  papers:
+    - title: World Action Learning via Interaction-Centric Spectral Latent Guidance
+      authors: [Zhiming Liu, Yikun Miao, Ying Chen, Hongrui Yin, Fangqi Zhu, Xiaoyi Pang, Quanxin Shou, Zhengyang Yan, Haodong Wang, Song Guo]
+      equal_contributors: 3
+      featured: true
+      image: wing.webp
+      alt: WING transfers interaction cues from human videos to robot actions
+      description: WING learns which motions in egocentric videos come from human interaction, then uses their shared temporal structure to guide robot actions.
+      venue: arXiv 2026
+      arxiv: https://arxiv.org/abs/2610.03607
+      code: https://github.com/MIKUZ12/WING_code
+      project: https://mikuz12.github.io/wing/
+    - title: "SteerQuant: Steering Quantization Error with Action-Guided Scaling in World-Action Models"
+      authors: [Yunhan Wang, Haodong Wang, Zhiming Liu, Zicong Hong, Qianli Liu, Xiaoyi Pang, Yangjia Hu, Quanxin Shou, Yikun Miao, Song Guo]
+      equal_contributors: 2
+      image: steerquant.webp
+      alt: SteerQuant calibration stages for action-guided quantization
+      description: SteerQuant measures how quantization errors affect a robot’s actions and uses those measurements to run world-action models at 4-bit precision.
+      venue: arXiv 2026
+      arxiv: https://arxiv.org/abs/2609.39056
+      code: https://github.com/CathyyW/Steerquant
+      project: https://cathyyw.github.io/Steerquant-Website/
+    - title: "Sparse-WAM: Accelerating World Action Models via Action-Guided Sparse Imagination"
+      authors: [Xinling Xie, Haodong Wang, Jiazhi Mi, Zhiming Liu, Zicong Hong, Xiaoyi Pang, Qianli Liu, Yangjia Hu, Zhengyang Yan, Ying Chen, Song Guo]
+      equal_contributors: 2
+      image: sparse-wam.webp
+      alt: Sparse-WAM uses action attention to select future-frame tokens
+      description: Sparse-WAM speeds up robot inference by identifying the parts of predicted video frames that matter for the next actions and reusing that selection across denoising steps.
+      venue: arXiv 2026
+      arxiv: https://arxiv.org/abs/2609.38984
+      code: https://github.com/Rockylix/Sparse-WAM
+      project: https://rockylix.github.io/Sparse-WAM.github.io/
+
+- id: mllms
+  label: MLLMs
+  heading: Multimodal Large Language Models
+  papers:
+    - title: "Correcting Visual Blur Induced by Attention Distraction to Reduce Hallucinations: Algorithm and Theory"
+      authors: [Quanjiang Li, Zhiming Liu, Wei Luo, Tingjin Luo, Chenping Hou]
+      equal_contributors: 2
+      featured: true
+      image: afip.png
+      alt: AFIP overview
+      description: We identify the link between human-like attention distraction and object hallucinations in multimodal models, and propose AFIP, a training-free method that corrects spatial and temporal attention dispersion to enhance visual grounding without additional training.
+      venue: ICML 2026
+      arxiv: https://arxiv.org/abs/2605.24602
+      code: https://github.com/MIKUZ12/AFIP
+    - title: Do All Individual Layers Help? An Empirical Study of Task-Interfering Layers in Vision-Language Models
+      authors: [Zhiming Liu, Yujie Wei, Lei Feng, Xiu Su, Xiaobo Xia, Weili Guan, Zeke Xie, Shuo Yang]
+      featured: true
+      image: talo.png
+      alt: TALO overview
+      description: We identify task-interfering layers in vision-language models and propose a lightweight test-time intervention strategy that improves downstream few-shot reasoning without retraining.
+      venue: CVPR 2026
+      arxiv: https://arxiv.org/abs/2602.01167
+      code: https://github.com/MIKUZ12/Do-all-individual-layers-help
+      project: https://mikuz12.github.io/Do_All_Individual_Layers_Help/
+
+- id: vlms
+  label: VLMs
+  heading: Vision-Language Models
+  papers:
+    - title: What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from a Update Perspective
+      authors: [Jiazhen Huang, Xiao Chen, Zhiming Liu, Yaru Sun, Jingyan Jiang, Zhi Wang]
+      equal_contributors: 3
+      emphasize_title: true
+      image: ttabc.png
+      alt: TTABC overview
+      description: We show that adaptation gains primarily arise from test-time evidence and reliable proxies rather than heavy optimization, and the most effective adaptation paradigm varies with the type of distribution shift.
+      venue: NeurIPS 2026
+      arxiv: https://arxiv.org/pdf/2606.14299
+      code: https://github.com/walawalagoose/TTABC
+      project: https://walawalagoose.github.io/TTABC/
+    - title: Von Mises-Fisher Mixture Model with Dynamic Shrinkage for Realistic Test-Time Transduction
+      authors: [Jiazhen Huang, Zhiming Liu, Changhu Wang, Wei Ju, Ziyue Qiao, Xiao Luo]
+      image: moon.png
+      alt: MOON overview
+      description: We identify the brittleness of transductive methods under imbalanced distributions and propose MOON, a training-free, model-agnostic framework that dynamically adjusts shrinkage strength to mitigate negative transfer.
+      venue: ICML 2026
+      arxiv: https://arxiv.org/abs/2607.15851v1
+      code: https://github.com/walawalagoose/MOON
+    - title: Test-Time Distillation for Continual Model Adaptation
+      authors: [Xiao Chen, Jiazhen Huang, Zhiming Liu, Qinting Jiang, Fanding Huang, Jingyan Jiang, Zhi Wang]
+      equal_contributors: 2
+      image: ttd.png
+      alt: TTD overview
+      description: We propose a collaborative test-time distillation framework for continual model adaptation that improves robustness and generalization under realistic distribution shifts.
+      venue: CVPR 2026
+      arxiv: https://arxiv.org/abs/2506.02671
+      code: https://github.com/walawalagoose/TTD
+
+- id: representation-learning
+  label: Representation Learning
+  heading: Representation Learning
+  papers:
+    - title: Adaptive Disentangled Representation Learning for Incomplete Multi-View Multi-Label Classification
+      authors: [Quanjiang Li, Zhiming Liu, Tianxiang Xu, Tingjin Luo, Chenping Hou]
+      equal_contributors: 3
+      image: adrl.png
+      alt: ADRL overview
+      description: We proposed ADRL, a novel framework that jointly addresses structural distortion and semantic ambiguity in incomplete multi-view settings by integrating label-guided feature disentanglement and category-aware embedding interaction.
+      venue: Under Review
+      arxiv: https://arxiv.org/abs/2601.05785
