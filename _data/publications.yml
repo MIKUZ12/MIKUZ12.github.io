@@ -34,9 +34,9 @@
       code: https://github.com/Rockylix/Sparse-WAM
       project: https://rockylix.github.io/Sparse-WAM.github.io/
 
-- id: vlms
-  label: VLMs
-  heading: Vision-Language Models
+- id: mllms
+  label: MLLMs
+  heading: Multimodal Large Language Models
   papers:
     - title: "Correcting Visual Blur Induced by Attention Distraction to Reduce Hallucinations: Algorithm and Theory"
       authors: [Quanjiang Li, Zhiming Liu, Wei Luo, Tingjin Luo, Chenping Hou]
@@ -56,6 +56,11 @@
       arxiv: https://arxiv.org/abs/2602.01167
       code: https://github.com/MIKUZ12/Do-all-individual-layers-help
       project: https://mikuz12.github.io/Do_All_Individual_Layers_Help/
+
+- id: vlms
+  label: VLMs
+  heading: Vision-Language Models
+  papers:
     - title: What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from a Update Perspective
       authors: [Jiazhen Huang, Xiao Chen, Zhiming Liu, Yaru Sun, Jingyan Jiang, Zhi Wang]
       equal_contributors: 3
