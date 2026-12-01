@@ -34,14 +34,13 @@
       code: https://github.com/Rockylix/Sparse-WAM
       project: https://rockylix.github.io/Sparse-WAM.github.io/
 
-- id: mllms
-  label: MLLMs
-  heading: Multimodal Large Language Models
+- id: vlms
+  label: VLMs
+  heading: Vision-Language Models
   papers:
     - title: "Correcting Visual Blur Induced by Attention Distraction to Reduce Hallucinations: Algorithm and Theory"
       authors: [Quanjiang Li, Zhiming Liu, Wei Luo, Tingjin Luo, Chenping Hou]
       equal_contributors: 2
-      featured: true
       image: afip.png
       alt: AFIP overview
       description: We identify the link between human-like attention distraction and object hallucinations in multimodal models, and propose AFIP, a training-free method that corrects spatial and temporal attention dispersion to enhance visual grounding without additional training.
@@ -50,7 +49,6 @@
       code: https://github.com/MIKUZ12/AFIP
     - title: Do All Individual Layers Help? An Empirical Study of Task-Interfering Layers in Vision-Language Models
       authors: [Zhiming Liu, Yujie Wei, Lei Feng, Xiu Su, Xiaobo Xia, Weili Guan, Zeke Xie, Shuo Yang]
-      featured: true
       image: talo.png
       alt: TALO overview
       description: We identify task-interfering layers in vision-language models and propose a lightweight test-time intervention strategy that improves downstream few-shot reasoning without retraining.
@@ -58,11 +56,6 @@
       arxiv: https://arxiv.org/abs/2602.01167
       code: https://github.com/MIKUZ12/Do-all-individual-layers-help
       project: https://mikuz12.github.io/Do_All_Individual_Layers_Help/
-
-- id: vlms
-  label: VLMs
-  heading: Vision-Language Models
-  papers:
     - title: What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from a Update Perspective
       authors: [Jiazhen Huang, Xiao Chen, Zhiming Liu, Yaru Sun, Jingyan Jiang, Zhi Wang]
       equal_contributors: 3
@@ -92,9 +85,9 @@
       arxiv: https://arxiv.org/abs/2506.02671
       code: https://github.com/walawalagoose/TTD
 
-- id: representation-learning
-  label: Representation Learning
-  heading: Representation Learning
+- id: multi-view-learning
+  label: Multi-View Learning
+  heading: Multi-View Learning
   papers:
     - title: Adaptive Disentangled Representation Learning for Incomplete Multi-View Multi-Label Classification
       authors: [Quanjiang Li, Zhiming Liu, Tianxiang Xu, Tingjin Luo, Chenping Hou]
