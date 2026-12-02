@@ -155,7 +155,6 @@ h1:before, .anchor:before {
     --site-muted: #56616b;
     --masthead-bg-custom: #edeef0;
     --masthead-shadow: 0 6px 22px rgba(49, 54, 65, 0.08);
-    --nav-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7);
 }
 
 html {
@@ -251,9 +250,8 @@ body,
 }
 
 .site-nav__link.nav-active {
-    background-color: rgba(70, 74, 81, 0.12);
-    box-shadow: var(--nav-shadow);
-    color: #444a51;
+    background-color: var(--name-accent);
+    color: #ffffff;
 }
 
 .page__content h1 {
@@ -404,12 +402,13 @@ body,
     transform: translateY(-2px);
 }
 
-.author__social-link:active {
-    transform: translateY(0) scale(0.96);
+.author__social-link:focus-visible,
+.author__social-link.is-selected {
+    background: var(--name-accent);
 }
 
-.author__social-link:focus-visible {
-    outline: none;
+.author__social-link:active {
+    transform: translateY(0) scale(0.96);
 }
 
 @media (max-width: 768px) {
