@@ -42,11 +42,16 @@
     }
 
     function updateActiveLink() {
-      var scrollY = window.scrollY + 120;
+      var viewportBottom = window.scrollY + window.innerHeight;
+      if (viewportBottom >= document.documentElement.scrollHeight - 2) {
+        setActive(items[items.length - 1].link);
+        return;
+      }
+
       var active = items[0].link;
 
       items.forEach(function (item) {
-        if (item.target.offsetTop <= scrollY) {
+        if (item.target.getBoundingClientRect().top <= 120) {
           active = item.link;
         }
       });

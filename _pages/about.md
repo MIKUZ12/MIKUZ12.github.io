@@ -230,3 +230,17 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
     </div>
   </div>
 </div>
+
+# <i class="fas fa-pen-nib section-icon" aria-hidden="true"></i> Blog
+
+<article>
+  <a class="blog-card" href="https://mikuz12.github.io/gpr-trilemma/" aria-labelledby="gpr-trilemma-title">
+    <div class="blog-card__copy">
+      <h2 id="gpr-trilemma-title">The Embodied Intelligence Trilemma</h2>
+      <p class="blog-card__subtitle">From Foundation Models to Foundation Systems</p>
+      <p class="blog-card__summary">An interactive perspective on the trade-offs between generalization, precision, and reactivity in embodied AI.</p>
+      <span class="blog-card__action">Read article <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+    </div>
+    <img class="blog-card__cover" src="{{ '/images/gpr-trilemma-cover.webp' | relative_url }}" alt="" width="720" height="424" loading="lazy">
+  </a>
+</article>
