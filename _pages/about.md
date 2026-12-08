@@ -76,28 +76,34 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
 
 <div class="experience-container">
   <div class="experience-card">
-    <img src="/images/hkust.png" alt="HKUST logo" class="experience-logo">
+    <div class="experience-school">
+      <img src="/images/hkust.png" alt="" class="experience-logo">
+      <abbr title="Hong Kong University of Science and Technology">HKUST</abbr>
+    </div>
     <div class="experience-info">
-      <strong>Hong Kong University of Science and Technology</strong><br>
-      <em>April 2026 - Present</em><br>
+      <em>Apr 2026 – Present</em><br>
       Visiting Student<br>
       Advisor: <a href="https://cse.hkust.edu.hk/~songguo/"><em>Prof. Song Guo</em></a>
     </div>
   </div>
   <div class="experience-card">
-    <img src="/images/thu.png" alt="Tsinghua University logo" class="experience-logo">
+    <div class="experience-school">
+      <img src="/images/thu.png" alt="" class="experience-logo">
+      <abbr title="Tsinghua University">THU</abbr>
+    </div>
     <div class="experience-info">
-      <strong>Tsinghua University</strong><br>
-      <em>November 2025 - April 2026</em><br>
+      <em>Nov 2025 – Apr 2026</em><br>
       Research Intern<br>
       Advisor: <a href="https://mmlab-sigs.github.io/groups/zwang/"><em>Prof. Zhi Wang</em></a>
     </div>
   </div>
   <div class="experience-card">
-    <img src="/images/hit.png" alt="Harbin Institute of Technology logo" class="experience-logo">
+    <div class="experience-school">
+      <img src="/images/hit.png" alt="" class="experience-logo">
+      <abbr title="Harbin Institute of Technology (Shenzhen)">HITSZ</abbr>
+    </div>
     <div class="experience-info">
-      <strong>Harbin Institute of Technology (Shenzhen)</strong><br>
-      <em>March 2025 - April 2026</em><br>
+      <em>Mar 2025 – Apr 2026</em><br>
       Research Intern<br>
       Advisor: <a href="https://homepage.hit.edu.cn/yangshuohit"><em>Prof. Shuo Yang</em></a>
     </div>
