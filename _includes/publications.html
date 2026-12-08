@@ -24,7 +24,11 @@
           {% endif %}
           <div class="pub-meta-row">
             <span class="pub-venue">{{ paper.venue }}</span>
+            {% if paper.arxiv %}
             <a class="pub-link" href="{{ paper.arxiv }}"><i class="fas fa-file-alt" aria-hidden="true"></i>arXiv</a>
+            {% elsif paper.paper %}
+            <a class="pub-link" href="{{ paper.paper }}"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a>
+            {% endif %}
             {% if paper.code %}
             <a class="pub-link" href="{{ paper.code }}"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
             {% endif %}

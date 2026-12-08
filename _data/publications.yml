@@ -2,6 +2,15 @@
   label: Embodied AI
   heading: Embodied AI
   papers:
+    - title: "UniWAVE: Unifying World as Video for Embodied Intelligence"
+      authors: [Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi, Xiaoyi Pang, Quanxin Shou, Ziyu Wang, Bohai Gu, Haodong Wang, Guoxin Zhang, Pengfei Wan, Song Guo]
+      equal_contributors: 3
+      image: uniwave.webp
+      alt: UniWAVE architecture with a shared video diffusion transformer for vision, actions, and geometry
+      description: UniWAVE represents visual observations, geometry, and robot actions as video so a single model can predict how the world changes and control a robot in closed loop.
+      venue: Preprint 2026
+      paper: https://joshmiao.github.io/UniWAVE/paper/UniWAVE.pdf
+      project: https://joshmiao.github.io/UniWAVE/
     - title: World Action Learning via Interaction-Centric Spectral Latent Guidance
       authors: [Zhiming Liu, Yikun Miao, Ying Chen, Hongrui Yin, Fangqi Zhu, Xiaoyi Pang, Quanxin Shou, Zhengyang Yan, Haodong Wang, Song Guo]
       equal_contributors: 3
