@@ -270,10 +270,10 @@
         margin-top: clamp(2rem, 3.2vw, 3.25rem);
         scroll-margin-top: 68px;
     }
-    .page__content #-academic-service,
-    .page__content #-academic-service .section-icon,
-    .academic-service dt {
-        color: var(--name-accent);
+    .academic-service__icon {
+        width: 1em;
+        height: 1em;
+        vertical-align: -0.12em;
     }
     .academic-service {
         display: flex;
@@ -285,12 +285,19 @@
         line-height: 1.5;
     }
     .academic-service dt,
-    .academic-service dd { margin: 0; }
-    .academic-service dt {
+    .academic-service dd {
+        margin: 0;
         font-family: var(--site-serif);
-        font-style: italic;
     }
-    .academic-service dd { font-weight: 600; }
+    .academic-service dt {
+        color: var(--name-accent);
+        font-style: normal;
+        font-weight: 700;
+    }
+    .academic-service dd {
+        font-style: italic;
+        font-weight: 400;
+    }
     .page__content .blog-card {
         display: grid;
         grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
