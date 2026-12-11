@@ -238,9 +238,7 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
 </div>
 
 <h1 id="-academic-service">
-  <svg class="section-icon academic-service__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M13 3.5H5.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6.25M7.5 12l3.25 3.25 10-10"/>
-  </svg>
+  <i class="fas fa-clipboard-list section-icon" aria-hidden="true"></i>
   Academic Service
 </h1>
 
