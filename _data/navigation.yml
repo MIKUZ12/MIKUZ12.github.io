@@ -18,5 +18,8 @@ main:
   - title: "Educations"
     url: "/#-educations"
 
+  - title: "Academic Service"
+    url: "/#-academic-service"
+
   - title: "Blog"
     url: "/#-blog"

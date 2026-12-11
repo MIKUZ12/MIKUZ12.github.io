@@ -265,10 +265,32 @@
     .pub-authors { font-size: 0.88rem; color: #6b7280; font-weight: normal; }
     .pub-desc { font-weight: normal; font-size: 0.93rem; color: #5f6368; }
     .pub-note { font-size: 0.82rem; color: var(--site-muted); font-weight: normal; }
+    .page__content #-academic-service,
     .page__content #-blog {
         margin-top: clamp(2rem, 3.2vw, 3.25rem);
         scroll-margin-top: 68px;
     }
+    .page__content #-academic-service,
+    .page__content #-academic-service .section-icon,
+    .academic-service dt {
+        color: var(--name-accent);
+    }
+    .academic-service {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.25rem 1.25rem;
+        margin: 0.8rem 0 0;
+        font-size: var(--news-text-size);
+        line-height: 1.5;
+    }
+    .academic-service dt,
+    .academic-service dd { margin: 0; }
+    .academic-service dt {
+        font-family: var(--site-serif);
+        font-style: italic;
+    }
+    .academic-service dd { font-weight: 600; }
     .page__content .blog-card {
         display: grid;
         grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
