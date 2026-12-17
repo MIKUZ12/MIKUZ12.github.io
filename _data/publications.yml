@@ -19,7 +19,7 @@
       image: wing.webp
       alt: WING transfers interaction cues from human videos to robot actions
       description: WING learns which motions in egocentric videos come from human interaction, then uses their shared temporal structure to guide robot actions.
-      venue: arXiv 2026
+      venue: ICLR 2027
       arxiv: https://arxiv.org/abs/2610.03607
       code: https://github.com/MIKUZ12/WING_code
       project: https://mikuz12.github.io/wing/
@@ -29,7 +29,7 @@
       image: steerquant.webp
       alt: SteerQuant calibration stages for action-guided quantization
       description: SteerQuant measures how quantization errors affect a robot’s actions and uses those measurements to run world-action models at 4-bit precision.
-      venue: arXiv 2026
+      venue: ICLR 2027
       arxiv: https://arxiv.org/abs/2609.39056
       code: https://github.com/CathyyW/Steerquant
       project: https://cathyyw.github.io/Steerquant-Website/
