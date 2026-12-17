@@ -30,7 +30,7 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
     <li class="profile-list__item">
       <time class="profile-list__date" datetime="2026-12">2026.12</time>
       <span class="profile-list__content">
-        <span class="profile-list__title">🎉🎉 WING and SteerQuant were both accepted at ICLR 2027!</span>
+        <span class="profile-list__title">🎉🎉 Two papers accepted by ICLR 2027</span>
       </span>
     </li>
     <li class="profile-list__item">
