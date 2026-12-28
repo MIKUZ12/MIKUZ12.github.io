@@ -110,5 +110,5 @@
       image: adrl.png
       alt: ADRL overview
       description: We proposed ADRL, a novel framework that jointly addresses structural distortion and semantic ambiguity in incomplete multi-view settings by integrating label-guided feature disentanglement and category-aware embedding interaction.
-      venue: Under Review
+      venue: T-PAMI
       arxiv: https://arxiv.org/abs/2601.05785
