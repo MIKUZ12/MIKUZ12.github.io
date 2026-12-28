@@ -36,7 +36,7 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
     <li class="profile-list__item">
       <time class="profile-list__date" datetime="2026-12">2026.12</time>
       <span class="profile-list__content">
-        <span class="profile-list__title">📄 One paper accepted by IEEE T-PAMI</span>
+        <span class="profile-list__title">🎉 One paper accepted by IEEE T-PAMI</span>
       </span>
     </li>
     <li class="profile-list__item">
@@ -55,7 +55,7 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
   <li class="profile-list__item">
       <time class="profile-list__date" datetime="2026-09">2026.09</time>
       <span class="profile-list__content">
-        <span class="profile-list__title">📄 One paper accepted by NeurIPS 2026</span>
+        <span class="profile-list__title">🎉 One paper accepted by NeurIPS 2026</span>
         <span class="profile-list__meta">NeurIPS 2026</span>
       </span>
     </li>
@@ -100,7 +100,8 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
     </div>
     <div class="experience-info">
       <em><time datetime="2026-12">Dec 2026</time> – Present</em><br>
-      Intern
+      Intern<br>
+      Interaction Center
     </div>
   </div>
   <div class="experience-card">
