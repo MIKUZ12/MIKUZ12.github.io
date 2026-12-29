@@ -30,12 +30,6 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
     <li class="profile-list__item">
       <time class="profile-list__date" datetime="2026-12">2026.12</time>
       <span class="profile-list__content">
-        <span class="profile-list__title">🤖 I joined <strong>AGIBOT</strong>’s Interaction Center as an intern!</span>
-      </span>
-    </li>
-    <li class="profile-list__item">
-      <time class="profile-list__date" datetime="2026-12">2026.12</time>
-      <span class="profile-list__content">
         <span class="profile-list__title">🎉 One paper accepted by <strong>IEEE T-PAMI</strong></span>
       </span>
     </li>
@@ -93,17 +87,6 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
 # <i class="fas fa-briefcase section-icon" aria-hidden="true"></i> Experience
 
 <div class="experience-container">
-  <div class="experience-card">
-    <div class="experience-school">
-      <img src="/images/agibot.png" alt="" class="experience-logo">
-      <span>AGIBOT</span>
-    </div>
-    <div class="experience-info">
-      <em><time datetime="2026-12">Dec 2026</time> – Present</em><br>
-      Intern<br>
-      Interaction Center
-    </div>
-  </div>
   <div class="experience-card">
     <div class="experience-school">
       <img src="/images/hkust.png" alt="" class="experience-logo">
