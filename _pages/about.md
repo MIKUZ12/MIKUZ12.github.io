@@ -256,7 +256,7 @@ I am currently diving into **world models and embodied AI**, aiming to help buil
 
 <dl class="academic-service">
   <dt>Conference Reviewer</dt>
-  <dd>ICLR 2027, CVPR 2027</dd>
+  <dd>ICLR 2027</dd>
 </dl>
 
 # <i class="fas fa-pen-nib section-icon" aria-hidden="true"></i> Blog
